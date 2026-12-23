@@ -1,0 +1,6 @@
+{
+  "name": "Happy Kids",
+  "description": "Happy Kids Adventure – Fun Learning World: A joyful kids learning game with 5 mini-games, storybook cartoon worlds, rewards, and voice feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

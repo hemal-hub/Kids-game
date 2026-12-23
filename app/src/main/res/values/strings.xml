@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Happy Kids</string>
+    <string name="app_full_title">Happy Kids Adventure</string>
+    <string name="app_subtitle">Fun Learning World</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_rewards">Rewards</string>
+    <string name="action_settings">Parents</string>
+    <string name="action_home">Home</string>
+    <string name="action_restart">Restart</string>
+    <string name="action_play_again">Play Again</string>
+    <string name="action_worlds">Worlds</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_reset">Reset Progress</string>
+    <string name="age_sprout_label">Ages 4–6</string>
+    <string name="age_explorer_label">Ages 7–10</string>
+    <string name="daily_challenge_title">Daily Adventure</string>
+    <string name="mode_fruit_title">Fruit Catcher</string>
+    <string name="mode_math_title">Math Challenge</string>
+    <string name="mode_animal_title">Animal Quiz</string>
+    <string name="mode_alphabet_title">Alphabet Adventure</string>
+    <string name="mode_memory_title">Memory Match</string>
+    <string name="cd_sound_toggle">Toggle sound effects and voice</string>
+    <string name="cd_music_toggle">Toggle background music</string>
+    <string name="cd_home_button">Return home</string>
+    <string name="cd_restart_button">Restart game</string>
+    <string name="cd_back_button">Go back</string>
+    <string name="cd_parent_settings">Open parent settings</string>
+    <string name="cd_mascot">Friendly cartoon companion</string>
+</resources>
